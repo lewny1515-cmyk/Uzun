@@ -4,20 +4,25 @@
    "id": "yXG_URLc1Ao",
    "kat": "fps",
    "t": 1798024678.3665588
+  },
+  {
+   "id": "l9AD944g5Xk",
+   "kat": "ram",
+   "t": 1798049190.5396686
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "nzLNbyw85mo",
-   "deneme": 3
+   "id": "l9AD944g5Xk",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "nzLNbyw85mo",
-   "liste": "PC Hızlandırma ve FPS Rehberleri",
-   "deneme": 5
+   "id": "l9AD944g5Xk",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

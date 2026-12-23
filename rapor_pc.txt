@@ -50,3 +50,12 @@
 [2026-12-23 17:43:44] Uzun video: bugün yapılacak iş yok
 [2026-12-23 19:15:22] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-23 19:15:22] Uzun video: bugün yapılacak iş yok
+[2026-12-23 21:05:40] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-23 21:05:40] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 21:05:40] Konu: [ram] En çok RAM kullanan 5 işlem
+[2026-12-23 21:05:40] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 21:05:41] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 21:06:28] Video hazır: 39.6 sn
+[2026-12-23 21:06:30] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 21:06:30] YÜKLENDİ: https://youtube.com/shorts/l9AD944g5Xk (kütüphanede kalan: 72)
+[2026-12-23 21:08:00] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

@@ -9,24 +9,19 @@
  "yorum_bekleyen": [
   {
    "id": "yXG_URLc1Ao",
-   "deneme": 2
+   "deneme": 3
   },
   {
    "id": "nzLNbyw85mo",
-   "deneme": 1
+   "deneme": 2
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "yXG_URLc1Ao",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "nzLNbyw85mo",
    "liste": "PC Hızlandırma ve FPS Rehberleri",
-   "deneme": 1
+   "deneme": 2
   }
  ],
  "kapak_bekleyen": [],

@@ -1,1 +1,10 @@
 2026-12-23 14:17	fps	DirectX bilgini gör	yXG_URLc1Ao
+2026-12-23 15:05	uzun:ram	Bellek sağlık testi	nzLNbyw85mo
+2026-12-23 15:05	uzun:fps	Pencereli oyun iyileştirmesi	nzLNbyw85mo
+2026-12-23 15:05	uzun:hizmet	Gereksiz arka plan uygulaması	nzLNbyw85mo
+2026-12-23 15:05	uzun:cmd	Bozuk sistem dosyalarını onar	nzLNbyw85mo
+2026-12-23 15:05	uzun:ping	Kablolu bağlantıya geç	nzLNbyw85mo
+2026-12-23 15:05	uzun:disk	Sürücüleri iyileştir	nzLNbyw85mo
+2026-12-23 15:05	uzun:gpu	G-SYNC etkinleştir	nzLNbyw85mo
+2026-12-23 15:05	uzun:baslangic	Ayarlardan başlangıç listesi	nzLNbyw85mo
+2026-12-23 15:05	uzun:kisayol	Sanal masaüstü	nzLNbyw85mo

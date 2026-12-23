@@ -8,3 +8,32 @@
 [2026-12-23 14:27:07] Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
 [2026-12-23 14:35:43] Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
 [2026-12-23 14:37:18] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 14:52:52] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 14:52:53] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:52:53] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:53:32] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-23 14:53:58] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:53:58] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:54:33] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-23 14:55:00] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:55:01] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:55:34] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:55:35] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:56:08] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:56:09] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:56:38] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:56:38] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:57:20] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-23 14:57:51] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:57:51] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:58:56] Gemini gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-23 14:59:24] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 14:59:24] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 14:59:59] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-23 15:00:30] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-23 15:00:30] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-23 15:05:43] UZUN VİDEO YÜKLENDİ: https://youtu.be/nzLNbyw85mo
+[2026-12-23 15:07:45] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 15:07:45] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 15:07:45] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-23 15:07:45] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

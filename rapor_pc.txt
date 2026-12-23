@@ -48,3 +48,5 @@
 [2026-12-23 16:42:35] Bu saat için video zaten yüklendi / henüz zamanı değil
 [2026-12-23 17:43:44] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-23 17:43:44] Uzun video: bugün yapılacak iş yok
+[2026-12-23 19:15:22] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-23 19:15:22] Uzun video: bugün yapılacak iş yok

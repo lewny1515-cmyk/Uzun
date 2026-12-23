@@ -19,9 +19,9 @@ W, H, FPS, SR = 1080, 1920, 30, 48000
 GECMIS, RAPOR, KALP, DURUM = map(Path, ("pc_gecmis.txt", "rapor_pc.txt", "heartbeat_pc.txt", "durum_pc.json"))
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.force-ssl"]
-# gemini-2.0-* ve 1.5-* kapatıldığı için listede yok.
-MODELLER = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
-            "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"]
+# Hızlı ve çalışan modeller en başa alındı.
+MODELLER = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest",
+            "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 
 # --------------------------------------------------------------------------
 # ELLE HAZIRLANMIŞ GÜVENLİ KÜTÜPHANE: kategori|başlık|adımlar(;)|gerçek etkisi
@@ -160,7 +160,7 @@ def gecmis():
 def kesfet(anahtar):
     try:
         r = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
-                         headers={"x-goog-api-key": anahtar}, timeout=30).json()
+                         headers={"x-goog-api-key": anahtar}, timeout=20).json()
         ad = [m["name"].split("/")[-1] for m in r.get("models", [])]
         return sorted((a for a in ad if re.fullmatch(r"gemini-[\d.]+-flash(-lite)?", a)), reverse=True)
     except Exception:
@@ -172,15 +172,15 @@ def gemini(istem):
     if not anahtar:
         return None
     for model in dict.fromkeys(MODELLER + kesfet(anahtar)):
-        for i in range(3):
+        for i in range(2):
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": anahtar}, timeout=120,
+                    headers={"x-goog-api-key": anahtar}, timeout=35,
                     json={"contents": [{"parts": [{"text": istem}]}],
                           "generationConfig": {"responseMimeType": "application/json"}})
                 if r.status_code in (429, 500, 502, 503, 504):
-                    time.sleep(5 * 2 ** i + random.random() * 3)
+                    time.sleep(4 * 2 ** i + random.random() * 2)
                     continue
                 if r.status_code != 200:
                     log(f"Gemini {model}: HTTP {r.status_code}")
@@ -190,7 +190,7 @@ def gemini(istem):
                 return json.loads(re.search(r"\{.*\}", metin, re.S).group())
             except Exception as e:
                 log(f"Gemini {model}: {str(e)[:150]}")
-                time.sleep(3 * (i + 1))
+                time.sleep(2 * (i + 1))
     return None
 
 

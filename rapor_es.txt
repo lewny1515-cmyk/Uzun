@@ -1,0 +1,7 @@
+[2026-12-24 16:26:23] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-24 16:26:23] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-24 16:27:12] Gemini gemini-flash-latest: timeout (2/2)
+[2026-12-24 16:33:45] LONG VIDEO UPLOADED: https://youtu.be/mMRe-4BtGnc
+[2026-12-24 16:35:15] Kapak yüklenemedi (kanal telefon doğrulaması gerekli olabilir): <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=mMRe-4BtGnc&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t
+[2026-12-24 16:35:15] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-24 16:35:15] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

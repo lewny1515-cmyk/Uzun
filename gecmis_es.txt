@@ -1,0 +1,10 @@
+2026-12-24 16:33	uzun:ram	Monitor de recursos	mMRe-4BtGnc
+2026-12-24 16:33	uzun:fps	Modo de juego	mMRe-4BtGnc
+2026-12-24 16:33	uzun:hizmet	Optimización de distribución	mMRe-4BtGnc
+2026-12-24 16:33	uzun:cmd	Repara archivos del sistema	mMRe-4BtGnc
+2026-12-24 16:33	uzun:ping	Pausa las actualizaciones	mMRe-4BtGnc
+2026-12-24 16:33	uzun:disk	Comprueba si TRIM está activo	mMRe-4BtGnc
+2026-12-24 16:33	uzun:gpu	Activa G-SYNC	mMRe-4BtGnc
+2026-12-24 16:33	uzun:baslangic	Inicio desde Configuración	mMRe-4BtGnc
+2026-12-24 16:33	uzun:kisayol	Panel de emojis	mMRe-4BtGnc
+2026-12-24 16:33	uzun:gizli	Monitor de confiabilidad	mMRe-4BtGnc

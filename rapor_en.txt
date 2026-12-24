@@ -1,0 +1,9 @@
+[2026-12-24 16:22:47] Topic: [hizmet] Stop background apps
+[2026-12-24 16:22:47] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-24 16:22:47] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-24 16:23:22] Gemini gemini-flash-latest: timeout (1/2)
+[2026-12-24 16:23:57] Gemini gemini-flash-latest: timeout (2/2)
+[2026-12-24 16:24:37] Video hazır: 38.6 sn
+[2026-12-24 16:24:39] UPLOADED: https://youtube.com/shorts/cFGhNd0fqso
+[2026-12-24 16:25:39] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-24 16:25:39] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

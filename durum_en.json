@@ -13,12 +13,8 @@
  ],
  "yorum_bekleyen": [
   {
-   "id": "QpLoM5YolN8",
-   "deneme": 3
-  },
-  {
    "id": "ADY1rP20MIU",
-   "deneme": 2
+   "deneme": 3
   }
  ],
  "liste_bekleyen": [
@@ -47,7 +43,7 @@
    "id": "QpLoM5YolN8",
    "yazi": "STOP THE LAG",
    "adet": 10,
-   "deneme": 2
+   "deneme": 3
   }
  ]
 }

@@ -4,16 +4,21 @@
    "id": "cFGhNd0fqso",
    "kat": "hizmet",
    "t": 1798129479.8505352
+  },
+  {
+   "id": "ADY1rP20MIU",
+   "kat": "ram",
+   "t": 1798147890.4748116
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "cFGhNd0fqso",
-   "deneme": 2
+   "id": "QpLoM5YolN8",
+   "deneme": 3
   },
   {
-   "id": "QpLoM5YolN8",
-   "deneme": 1
+   "id": "ADY1rP20MIU",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -26,6 +31,11 @@
    "id": "QpLoM5YolN8",
    "liste": "PC Speed and FPS Guides",
    "deneme": 0
+  },
+  {
+   "id": "ADY1rP20MIU",
+   "liste": "Quick PC Tips",
+   "deneme": 0
   }
  ],
  "listeler": {},
@@ -37,7 +47,7 @@
    "id": "QpLoM5YolN8",
    "yazi": "STOP THE LAG",
    "adet": 10,
-   "deneme": 1
+   "deneme": 2
   }
  ]
 }

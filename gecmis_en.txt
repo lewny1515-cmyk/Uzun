@@ -1,1 +1,11 @@
 2026-12-24 16:24	hizmet	Stop background apps	cFGhNd0fqso
+2026-12-24 16:44	uzun:ram	Check your RAM speed	QpLoM5YolN8
+2026-12-24 16:44	uzun:fps	Game Mode	QpLoM5YolN8
+2026-12-24 16:44	uzun:hizmet	Uninstall unused programs	QpLoM5YolN8
+2026-12-24 16:44	uzun:cmd	Timed shutdown	QpLoM5YolN8
+2026-12-24 16:44	uzun:ping	Wi-Fi signal quality	QpLoM5YolN8
+2026-12-24 16:44	uzun:disk	Check disk health	QpLoM5YolN8
+2026-12-24 16:44	uzun:gpu	Enable G-SYNC	QpLoM5YolN8
+2026-12-24 16:44	uzun:baslangic	Trim startup apps	QpLoM5YolN8
+2026-12-24 16:44	uzun:kisayol	Hidden power menu	QpLoM5YolN8
+2026-12-24 16:44	uzun:gizli	Night light	QpLoM5YolN8

@@ -9,6 +9,10 @@
  "yorum_bekleyen": [
   {
    "id": "cFGhNd0fqso",
+   "deneme": 2
+  },
+  {
+   "id": "QpLoM5YolN8",
    "deneme": 1
   }
  ],
@@ -17,7 +21,23 @@
    "id": "cFGhNd0fqso",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "QpLoM5YolN8",
+   "liste": "PC Speed and FPS Guides",
+   "deneme": 0
   }
  ],
- "listeler": {}
+ "listeler": {},
+ "uzunlar": [
+  "QpLoM5YolN8"
+ ],
+ "kapak_bekleyen": [
+  {
+   "id": "QpLoM5YolN8",
+   "yazi": "STOP THE LAG",
+   "adet": 10,
+   "deneme": 1
+  }
+ ]
 }

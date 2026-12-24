@@ -1,0 +1,113 @@
+name: PC Global Bot (EN + ES)
+
+on:
+  schedule:                          # UTC          TR
+    - cron: "0 15,21 * * *"          # EN Shorts    18:00, 00:00
+    - cron: "0 16,22 * * *"          # ES Shorts    19:00, 01:00
+    - cron: "0 19 * * 2,5"           # EN uzun      Salı, Cuma 22:00
+    - cron: "0 20 * * 0,3"           # ES uzun      Çarşamba, Pazar 23:00
+    - cron: "45 15,16,21,22 * * *"   # yedek (Shorts)
+    - cron: "30 20 * * 2,5"          # yedek (EN uzun)
+    - cron: "30 21 * * 0,3"          # yedek (ES uzun)
+  workflow_dispatch:
+    inputs:
+      dil:
+        description: "Kanal"
+        type: choice
+        options: [en, es]
+        default: en
+      tur:
+        description: "Video türü"
+        type: choice
+        options: [shorts, uzun]
+        default: shorts
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pc-global
+  cancel-in-progress: false
+
+jobs:
+  global:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # sırada beklediyse en güncel geçmişi al
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Yapılacak iş var mı
+        id: kontrol
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            python pc_global_bot.py check
+          fi
+
+      - name: Sistem paketleri
+        if: steps.kontrol.outputs.due == 'true'
+        run: |
+          for i in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core && break
+            sleep 30
+          done
+
+      - name: Python paketleri
+        if: steps.kontrol.outputs.due == 'true'
+        run: |
+          for i in 1 2 3; do
+            pip install -U edge-tts "pillow>=10,<14" "numpy<3" "requests<3" \
+              "google-api-python-client<3" "google-auth<3" google-auth-oauthlib && break
+            sleep 30
+          done
+
+      - name: Yedek ses (Piper)
+        if: steps.kontrol.outputs.due == 'true'
+        continue-on-error: true
+        run: |
+          pip install piper-tts
+          mkdir -p voices && cd voices
+          python -m piper.download_voices en_US-ryan-medium
+          python -m piper.download_voices es_MX-ald-medium
+
+      - name: Botu çalıştır
+        if: steps.kontrol.outputs.due == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          YT_REFRESH_TOKEN_ES: ${{ secrets.YT_REFRESH_TOKEN_ES }}
+          DIL: ${{ inputs.dil }}
+          TUR: ${{ inputs.tur }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python pc_global_bot.py run "$DIL" "$TUR"
+          else
+            python pc_global_bot.py auto
+          fi
+
+      - name: Kayıtları kaydet (60 gün koruması)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          date -u >> heartbeat_global.txt
+          tail -n 100 heartbeat_global.txt > h.tmp && mv h.tmp heartbeat_global.txt
+          for f in heartbeat_global.txt {rapor,gecmis}_{en,es}.txt {durum,havuz}_{en,es}.json; do
+            [ -f "$f" ] && git add -f "$f"
+          done
+          git commit -m "pc-global: kayıt [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -X theirs && git push && exit 0
+            git rebase --abort || true
+            sleep $((i * 15))
+          done
+          exit 1

@@ -9,12 +9,17 @@
    "id": "l9AD944g5Xk",
    "kat": "ram",
    "t": 1798049190.5396686
+  },
+  {
+   "id": "qwQU0m_Txa4",
+   "kat": "hizmet",
+   "t": 1798113384.7259753
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "l9AD944g5Xk",
-   "deneme": 2
+   "id": "qwQU0m_Txa4",
+   "deneme": 1
   }
  ],
  "listeler": {},
@@ -22,7 +27,12 @@
   {
    "id": "l9AD944g5Xk",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "qwQU0m_Txa4",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

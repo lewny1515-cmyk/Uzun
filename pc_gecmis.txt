@@ -11,3 +11,4 @@
 2026-12-23 21:06	ram	En çok RAM kullanan 5 işlem	l9AD944g5Xk
 2026-12-24 14:56	hizmet	Widget panosunu gizle	qwQU0m_Txa4
 2026-12-24 21:04	ping	Wi-Fi sinyal kalitesi	lIfj4RN-TpI
+2026-12-25 14:51	cmd	Zamanlı kapatma	KpYc2vLvXaQ

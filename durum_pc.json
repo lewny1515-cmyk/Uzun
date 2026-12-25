@@ -19,25 +19,30 @@
    "id": "lIfj4RN-TpI",
    "kat": "ping",
    "t": 1798135465.551332
+  },
+  {
+   "id": "KpYc2vLvXaQ",
+   "kat": "cmd",
+   "t": 1798199479.3391435
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "lIfj4RN-TpI",
-   "deneme": 2
+   "id": "KpYc2vLvXaQ",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "qwQU0m_Txa4",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "lIfj4RN-TpI",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "KpYc2vLvXaQ",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

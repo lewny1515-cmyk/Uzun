@@ -9,12 +9,17 @@
    "id": "VroSLmmmurM",
    "kat": "fps",
    "t": 1798150840.17703
+  },
+  {
+   "id": "Z9H_6OMr-y8",
+   "kat": "ping",
+   "t": 1798215923.7384186
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "VroSLmmmurM",
-   "deneme": 3
+   "id": "Z9H_6OMr-y8",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -25,7 +30,7 @@
    "id": "mMRe-4BtGnc",
    "yazi": "AJUSTES OCULTOS WINDOWS",
    "adet": 10,
-   "deneme": 4
+   "deneme": 5
   }
  ],
  "liste_bekleyen": [
@@ -41,6 +46,11 @@
   },
   {
    "id": "VroSLmmmurM",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "Z9H_6OMr-y8",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

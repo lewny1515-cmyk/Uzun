@@ -21,3 +21,4 @@
 2026-12-25 19:47	uzun:baslangic	What runs at boot	7Z2ZJmiwZCU
 2026-12-25 19:47	uzun:kisayol	Voice typing	7Z2ZJmiwZCU
 2026-12-25 19:47	uzun:gizli	Show file extensions	7Z2ZJmiwZCU
+2026-12-25 21:09	cmd	Update all your apps	2t_f9_1aG-s

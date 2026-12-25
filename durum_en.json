@@ -9,12 +9,17 @@
    "id": "ADY1rP20MIU",
    "kat": "ram",
    "t": 1798147890.4748116
+  },
+  {
+   "id": "OAsmEgYAp5k",
+   "kat": "cmd",
+   "t": 1798213436.0381362
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "ADY1rP20MIU",
-   "deneme": 3
+   "id": "OAsmEgYAp5k",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -32,6 +37,11 @@
    "id": "ADY1rP20MIU",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "OAsmEgYAp5k",
+   "liste": "Quick PC Tips",
+   "deneme": 0
   }
  ],
  "listeler": {},
@@ -43,7 +53,7 @@
    "id": "QpLoM5YolN8",
    "yazi": "STOP THE LAG",
    "adet": 10,
-   "deneme": 3
+   "deneme": 4
   }
  ]
 }

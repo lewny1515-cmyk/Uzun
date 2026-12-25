@@ -10,3 +10,4 @@
 2026-12-24 16:44	uzun:kisayol	Hidden power menu	QpLoM5YolN8
 2026-12-24 16:44	uzun:gizli	Night light	QpLoM5YolN8
 2026-12-24 21:31	ram	Find the RAM hog	ADY1rP20MIU
+2026-12-25 15:43	cmd	Repair the Windows image	OAsmEgYAp5k

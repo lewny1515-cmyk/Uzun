@@ -12,3 +12,4 @@
 2026-12-24 14:56	hizmet	Widget panosunu gizle	qwQU0m_Txa4
 2026-12-24 21:04	ping	Wi-Fi sinyal kalitesi	lIfj4RN-TpI
 2026-12-25 14:51	cmd	Zamanlı kapatma	KpYc2vLvXaQ
+2026-12-25 21:00	baslangic	Açılışta neler çalışıyor	tdCRxyQeKH4

@@ -24,25 +24,30 @@
    "id": "KpYc2vLvXaQ",
    "kat": "cmd",
    "t": 1798199479.3391435
+  },
+  {
+   "id": "tdCRxyQeKH4",
+   "kat": "baslangic",
+   "t": 1798221615.7819371
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "KpYc2vLvXaQ",
-   "deneme": 2
+   "id": "tdCRxyQeKH4",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "lIfj4RN-TpI",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "KpYc2vLvXaQ",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "tdCRxyQeKH4",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

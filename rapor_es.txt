@@ -72,3 +72,21 @@
 [2026-12-25 21:10:16] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-25 21:10:16] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-25 21:10:16] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-25 22:19:13] Topic: [baslangic] Carpeta de inicio
+[2026-12-25 22:19:13] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-25 22:19:13] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-25 22:19:48] Gemini gemini-flash-latest: timeout (1/2)
+[2026-12-25 22:20:21] Video hazır: 40.4 sn
+[2026-12-25 22:20:22] UPLOADED: https://youtube.com/shorts/vgytbFSE3AI
+[2026-12-25 22:21:22] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:22] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:23] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:23] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:23] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:23] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-25 22:21:24] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:24] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:24] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:24] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:24] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-25 22:21:24] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

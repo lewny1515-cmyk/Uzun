@@ -14,9 +14,19 @@
    "id": "Z9H_6OMr-y8",
    "kat": "ping",
    "t": 1798215923.7384186
+  },
+  {
+   "id": "vgytbFSE3AI",
+   "kat": "baslangic",
+   "t": 1798237222.8819828
   }
  ],
- "yorum_bekleyen": [],
+ "yorum_bekleyen": [
+  {
+   "id": "vgytbFSE3AI",
+   "deneme": 2
+  }
+ ],
  "uzunlar": [
   "mMRe-4BtGnc"
  ],
@@ -39,6 +49,11 @@
   },
   {
    "id": "Z9H_6OMr-y8",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "vgytbFSE3AI",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

@@ -11,3 +11,13 @@
 2026-12-24 16:44	uzun:gizli	Night light	QpLoM5YolN8
 2026-12-24 21:31	ram	Find the RAM hog	ADY1rP20MIU
 2026-12-25 15:43	cmd	Repair the Windows image	OAsmEgYAp5k
+2026-12-25 19:47	uzun:ram	Sleep background tabs	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:fps	Set your monitor Hz	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:hizmet	Turn off noisy notifications	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:cmd	System info in one command	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:ping	Test server access	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:disk	List free space	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:gpu	NVIDIA power management	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:baslangic	What runs at boot	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:kisayol	Voice typing	7Z2ZJmiwZCU
+2026-12-25 19:47	uzun:gizli	Show file extensions	7Z2ZJmiwZCU

@@ -18,8 +18,8 @@
  ],
  "yorum_bekleyen": [
   {
-   "id": "OAsmEgYAp5k",
-   "deneme": 3
+   "id": "7Z2ZJmiwZCU",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -42,18 +42,24 @@
    "id": "OAsmEgYAp5k",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "7Z2ZJmiwZCU",
+   "liste": "PC Speed and FPS Guides",
+   "deneme": 0
   }
  ],
  "listeler": {},
  "uzunlar": [
-  "QpLoM5YolN8"
+  "QpLoM5YolN8",
+  "7Z2ZJmiwZCU"
  ],
  "kapak_bekleyen": [
   {
-   "id": "QpLoM5YolN8",
-   "yazi": "STOP THE LAG",
+   "id": "7Z2ZJmiwZCU",
+   "yazi": "FPS AND SPEED",
    "adet": 10,
-   "deneme": 5
+   "deneme": 2
   }
  ]
 }

@@ -34,25 +34,30 @@
    "id": "xTsUDqL8Fvs",
    "kat": "kisayol",
    "t": 1798285474.1534376
+  },
+  {
+   "id": "BRHqgBIG5aw",
+   "kat": "disk",
+   "t": 1798307792.104769
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "xTsUDqL8Fvs",
-   "deneme": 2
+   "id": "BRHqgBIG5aw",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "tdCRxyQeKH4",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "xTsUDqL8Fvs",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "BRHqgBIG5aw",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

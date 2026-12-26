@@ -14,3 +14,4 @@
 2026-12-25 14:51	cmd	Zamanlı kapatma	KpYc2vLvXaQ
 2026-12-25 21:00	baslangic	Açılışta neler çalışıyor	tdCRxyQeKH4
 2026-12-26 14:44	kisayol	Masaüstünü anında göster	xTsUDqL8Fvs
+2026-12-26 20:56	disk	Geçici dosyaları temizle	BRHqgBIG5aw

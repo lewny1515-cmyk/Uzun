@@ -19,12 +19,17 @@
    "id": "2t_f9_1aG-s",
    "kat": "cmd",
    "t": 1798232954.3712046
+  },
+  {
+   "id": "sGIVBk8iyC0",
+   "kat": "ram",
+   "t": 1798298974.9082882
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "2t_f9_1aG-s",
-   "deneme": 3
+   "id": "sGIVBk8iyC0",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -57,6 +62,11 @@
    "id": "2t_f9_1aG-s",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "sGIVBk8iyC0",
+   "liste": "Quick PC Tips",
+   "deneme": 0
   }
  ],
  "listeler": {},
@@ -69,7 +79,7 @@
    "id": "7Z2ZJmiwZCU",
    "yazi": "FPS AND SPEED",
    "adet": 10,
-   "deneme": 4
+   "deneme": 5
   }
  ]
 }

@@ -24,12 +24,17 @@
    "id": "28juXIeiegI",
    "kat": "ram",
    "t": 1798301764.3900206
+  },
+  {
+   "id": "h9iomT1hETk",
+   "kat": "gizli",
+   "t": 1798323379.074741
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "28juXIeiegI",
-   "deneme": 3
+   "id": "h9iomT1hETk",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -64,6 +69,11 @@
   },
   {
    "id": "28juXIeiegI",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "h9iomT1hETk",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

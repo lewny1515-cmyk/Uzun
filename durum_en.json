@@ -34,9 +34,19 @@
    "id": "en_zpE_OPI0",
    "kat": "disk",
    "t": 1798385360.9576802
+  },
+  {
+   "id": "FbExo3DVMcE",
+   "kat": "bakim",
+   "t": 1798406979.121742
   }
  ],
- "yorum_bekleyen": [],
+ "yorum_bekleyen": [
+  {
+   "id": "FbExo3DVMcE",
+   "deneme": 2
+  }
+ ],
  "liste_bekleyen": [
   {
    "id": "cFGhNd0fqso",
@@ -80,6 +90,11 @@
   },
   {
    "id": "en_zpE_OPI0",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "FbExo3DVMcE",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

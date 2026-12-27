@@ -29,12 +29,17 @@
    "id": "RyZbc7NtET8",
    "kat": "fps",
    "t": 1798320495.4482949
+  },
+  {
+   "id": "en_zpE_OPI0",
+   "kat": "disk",
+   "t": 1798385360.9576802
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "RyZbc7NtET8",
-   "deneme": 3
+   "id": "en_zpE_OPI0",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -75,6 +80,11 @@
   },
   {
    "id": "RyZbc7NtET8",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "en_zpE_OPI0",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

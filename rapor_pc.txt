@@ -184,3 +184,34 @@
 [2026-12-27 16:29:54] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-27 16:29:55] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-27 16:29:55] Bu saat için video zaten yüklendi / henüz zamanı değil
+[2026-12-27 17:27:38] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-27 17:27:38] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-27 17:27:39] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:27:40] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:28:15] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-27 17:28:57] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:28:58] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:29:40] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:29:40] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:30:15] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-27 17:30:52] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-27 17:31:30] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:31:31] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:32:33] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-27 17:32:59] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:33:00] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:33:35] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-27 17:34:17] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:34:18] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:34:53] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-27 17:35:38] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:35:38] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:36:19] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:36:19] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:37:03] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-27 17:37:03] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-27 17:41:11] UZUN VİDEO YÜKLENDİ: https://youtu.be/di-9-kF3kng
+[2026-12-27 17:43:13] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-27 17:43:13] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-27 17:43:13] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-27 17:43:13] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

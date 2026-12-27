@@ -16,3 +16,12 @@
 2026-12-26 14:44	kisayol	Masaüstünü anında göster	xTsUDqL8Fvs
 2026-12-26 20:56	disk	Geçici dosyaları temizle	BRHqgBIG5aw
 2026-12-27 14:49	ram	RAM yiyen programı bul	cozlcq8O9Ag
+2026-12-27 17:41	uzun:ram	Arka plan sekmelerini uyut	di-9-kF3kng
+2026-12-27 17:41	uzun:fps	Oyuna yüksek performans ekran kartı	di-9-kF3kng
+2026-12-27 17:41	uzun:hizmet	Kullanılmayan programları kaldır	di-9-kF3kng
+2026-12-27 17:41	uzun:cmd	Dosya özetini doğrula	di-9-kF3kng
+2026-12-27 17:41	uzun:ping	Sunucuya erişimi test et	di-9-kF3kng
+2026-12-27 17:41	uzun:disk	Depolama Algısı	di-9-kF3kng
+2026-12-27 17:41	uzun:gpu	AMD metrik katmanı	di-9-kF3kng
+2026-12-27 17:41	uzun:baslangic	Gerçekten yeniden başlat	di-9-kF3kng
+2026-12-27 17:41	uzun:kisayol	Ekran alıntısı	di-9-kF3kng

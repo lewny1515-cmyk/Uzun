@@ -25,3 +25,4 @@
 2026-12-27 20:36	uzun:baslangic	Recorta apps de inicio	kjBPvpx9PlY
 2026-12-27 20:36	uzun:kisayol	Graba tu pantalla	kjBPvpx9PlY
 2026-12-27 20:36	uzun:gizli	Muestra las extensiones	kjBPvpx9PlY
+2026-12-27 22:16	ram	Top 5 procesos en RAM	qxZ1-GEvi2g

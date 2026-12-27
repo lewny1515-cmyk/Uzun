@@ -34,12 +34,17 @@
    "id": "i9ky-cl32Hw",
    "kat": "bakim",
    "t": 1798388275.3606443
+  },
+  {
+   "id": "qxZ1-GEvi2g",
+   "kat": "ram",
+   "t": 1798409808.8623977
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "kjBPvpx9PlY",
-   "deneme": 3
+   "id": "qxZ1-GEvi2g",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -51,7 +56,7 @@
    "id": "kjBPvpx9PlY",
    "yazi": "PC LENTA: SOLUCIÓN",
    "adet": 10,
-   "deneme": 3
+   "deneme": 4
   }
  ],
  "liste_bekleyen": [
@@ -98,6 +103,11 @@
   {
    "id": "kjBPvpx9PlY",
    "liste": "Guías para acelerar tu PC y subir FPS",
+   "deneme": 0
+  },
+  {
+   "id": "qxZ1-GEvi2g",
+   "liste": "Trucos rápidos de PC",
    "deneme": 0
   }
  ],

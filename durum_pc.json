@@ -44,29 +44,34 @@
    "id": "cozlcq8O9Ag",
    "kat": "ram",
    "t": 1798372181.3380466
+  },
+  {
+   "id": "6VwnZN-EwUQ",
+   "kat": "bakim",
+   "t": 1798394266.8021896
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "cozlcq8O9Ag",
+   "id": "di-9-kF3kng",
    "deneme": 3
   },
   {
-   "id": "di-9-kF3kng",
+   "id": "6VwnZN-EwUQ",
    "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "cozlcq8O9Ag",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "di-9-kF3kng",
    "liste": "PC Hızlandırma ve FPS Rehberleri",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "6VwnZN-EwUQ",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

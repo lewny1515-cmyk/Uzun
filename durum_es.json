@@ -38,14 +38,22 @@
  ],
  "yorum_bekleyen": [
   {
-   "id": "i9ky-cl32Hw",
+   "id": "kjBPvpx9PlY",
    "deneme": 2
   }
  ],
  "uzunlar": [
-  "mMRe-4BtGnc"
+  "mMRe-4BtGnc",
+  "kjBPvpx9PlY"
  ],
- "kapak_bekleyen": [],
+ "kapak_bekleyen": [
+  {
+   "id": "kjBPvpx9PlY",
+   "yazi": "PC LENTA: SOLUCIÓN",
+   "adet": 10,
+   "deneme": 2
+  }
+ ],
  "liste_bekleyen": [
   {
    "id": "mMRe-4BtGnc",
@@ -85,6 +93,11 @@
   {
    "id": "i9ky-cl32Hw",
    "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "kjBPvpx9PlY",
+   "liste": "Guías para acelerar tu PC y subir FPS",
    "deneme": 0
   }
  ],

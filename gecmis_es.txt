@@ -15,3 +15,13 @@
 2026-12-26 16:16	ram	Prueba la memoria	28juXIeiegI
 2026-12-26 22:16	gizli	Sesiones de concentración	h9iomT1hETk
 2026-12-27 16:17	bakim	Limpia el polvo	i9ky-cl32Hw
+2026-12-27 20:36	uzun:ram	Pestañas en suspensión de Edge	kjBPvpx9PlY
+2026-12-27 20:36	uzun:fps	Optimizar juegos en ventana	kjBPvpx9PlY
+2026-12-27 20:36	uzun:hizmet	Oculta los widgets	kjBPvpx9PlY
+2026-12-27 20:36	uzun:cmd	Verifica un archivo	kjBPvpx9PlY
+2026-12-27 20:36	uzun:ping	Prueba la conexión	kjBPvpx9PlY
+2026-12-27 20:36	uzun:disk	Mira el espacio libre	kjBPvpx9PlY
+2026-12-27 20:36	uzun:gpu	Reinicia el driver gráfico	kjBPvpx9PlY
+2026-12-27 20:36	uzun:baslangic	Recorta apps de inicio	kjBPvpx9PlY
+2026-12-27 20:36	uzun:kisayol	Graba tu pantalla	kjBPvpx9PlY
+2026-12-27 20:36	uzun:gizli	Muestra las extensiones	kjBPvpx9PlY

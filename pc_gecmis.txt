@@ -26,3 +26,4 @@
 2026-12-27 17:41	uzun:baslangic	Gerçekten yeniden başlat	di-9-kF3kng
 2026-12-27 17:41	uzun:kisayol	Ekran alıntısı	di-9-kF3kng
 2026-12-27 20:57	bakim	Dosya Geçmişi yedeği	6VwnZN-EwUQ
+2026-12-28 14:58	ping	Güncelleme indirmesini duraklat	6UagFkE3frk

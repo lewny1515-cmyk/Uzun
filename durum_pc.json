@@ -49,25 +49,30 @@
    "id": "6VwnZN-EwUQ",
    "kat": "bakim",
    "t": 1798394266.8021896
+  },
+  {
+   "id": "6UagFkE3frk",
+   "kat": "ping",
+   "t": 1798459111.5665526
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "6VwnZN-EwUQ",
-   "deneme": 2
+   "id": "6UagFkE3frk",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "di-9-kF3kng",
-   "liste": "PC Hızlandırma ve FPS Rehberleri",
-   "deneme": 5
-  },
-  {
    "id": "6VwnZN-EwUQ",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "6UagFkE3frk",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

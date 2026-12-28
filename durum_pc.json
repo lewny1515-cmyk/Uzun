@@ -54,25 +54,30 @@
    "id": "6UagFkE3frk",
    "kat": "ping",
    "t": 1798459111.5665526
+  },
+  {
+   "id": "XtYVdF7Mj3Q",
+   "kat": "ram",
+   "t": 1798481250.100892
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "6UagFkE3frk",
-   "deneme": 2
+   "id": "XtYVdF7Mj3Q",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "6VwnZN-EwUQ",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "6UagFkE3frk",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "XtYVdF7Mj3Q",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

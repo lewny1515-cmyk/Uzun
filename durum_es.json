@@ -44,12 +44,17 @@
    "id": "06vG6pcqJ74",
    "kat": "hizmet",
    "t": 1798475532.4974935
+  },
+  {
+   "id": "OZuuHvMRt_s",
+   "kat": "gpu",
+   "t": 1798496583.9805553
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "06vG6pcqJ74",
-   "deneme": 3
+   "id": "OZuuHvMRt_s",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -110,6 +115,11 @@
   },
   {
    "id": "06vG6pcqJ74",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "OZuuHvMRt_s",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

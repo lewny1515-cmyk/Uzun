@@ -44,12 +44,17 @@
    "id": "NMjDZUUJvUw",
    "kat": "gizli",
    "t": 1798472732.5093417
+  },
+  {
+   "id": "5CaQgEcX34M",
+   "kat": "cmd",
+   "t": 1798493656.39622
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "NMjDZUUJvUw",
-   "deneme": 3
+   "id": "5CaQgEcX34M",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -105,6 +110,11 @@
   },
   {
    "id": "NMjDZUUJvUw",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "5CaQgEcX34M",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

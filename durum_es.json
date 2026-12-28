@@ -39,26 +39,24 @@
    "id": "qxZ1-GEvi2g",
    "kat": "ram",
    "t": 1798409808.8623977
+  },
+  {
+   "id": "06vG6pcqJ74",
+   "kat": "hizmet",
+   "t": 1798475532.4974935
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "qxZ1-GEvi2g",
-   "deneme": 3
+   "id": "06vG6pcqJ74",
+   "deneme": 2
   }
  ],
  "uzunlar": [
   "mMRe-4BtGnc",
   "kjBPvpx9PlY"
  ],
- "kapak_bekleyen": [
-  {
-   "id": "kjBPvpx9PlY",
-   "yazi": "PC LENTA: SOLUCIÓN",
-   "adet": 10,
-   "deneme": 5
-  }
- ],
+ "kapak_bekleyen": [],
  "liste_bekleyen": [
   {
    "id": "mMRe-4BtGnc",
@@ -107,6 +105,11 @@
   },
   {
    "id": "qxZ1-GEvi2g",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "06vG6pcqJ74",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

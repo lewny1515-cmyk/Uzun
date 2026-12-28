@@ -26,3 +26,4 @@
 2026-12-27 20:36	uzun:kisayol	Graba tu pantalla	kjBPvpx9PlY
 2026-12-27 20:36	uzun:gizli	Muestra las extensiones	kjBPvpx9PlY
 2026-12-27 22:16	ram	Top 5 procesos en RAM	qxZ1-GEvi2g
+2026-12-28 16:32	hizmet	Desinstala lo que no usas	06vG6pcqJ74

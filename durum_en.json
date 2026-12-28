@@ -39,12 +39,17 @@
    "id": "FbExo3DVMcE",
    "kat": "bakim",
    "t": 1798406979.121742
+  },
+  {
+   "id": "NMjDZUUJvUw",
+   "kat": "gizli",
+   "t": 1798472732.5093417
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "FbExo3DVMcE",
-   "deneme": 3
+   "id": "NMjDZUUJvUw",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -95,6 +100,11 @@
   },
   {
    "id": "FbExo3DVMcE",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "NMjDZUUJvUw",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

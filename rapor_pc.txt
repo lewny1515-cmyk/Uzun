@@ -286,3 +286,7 @@
 [2026-12-29 14:56:35] YÜKLENDİ: https://youtube.com/shorts/yQUrvVbn-Wg (kütüphanede kalan: 52)
 [2026-12-29 14:58:05] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
 [2026-12-29 14:58:05] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-29 16:44:00] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-29 16:44:00] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-29 16:44:00] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-29 16:44:00] Bu saat için video zaten yüklendi / henüz zamanı değil

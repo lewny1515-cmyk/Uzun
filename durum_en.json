@@ -54,11 +54,16 @@
    "id": "wOKZA0IkZ14",
    "kat": "baslangic",
    "t": 1798559065.6958375
+  },
+  {
+   "id": "6GAe7BlZUH4",
+   "kat": "ram",
+   "t": 1798579065.7533355
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "bUsfL1RuloI",
+   "id": "6GAe7BlZUH4",
    "deneme": 2
   }
  ],
@@ -132,6 +137,11 @@
    "id": "bUsfL1RuloI",
    "liste": "PC Speed and FPS Guides",
    "deneme": 0
+  },
+  {
+   "id": "6GAe7BlZUH4",
+   "liste": "Quick PC Tips",
+   "deneme": 0
   }
  ],
  "listeler": {},
@@ -145,7 +155,7 @@
    "id": "bUsfL1RuloI",
    "yazi": "HIDDEN WINDOWS SETTINGS",
    "adet": 10,
-   "deneme": 2
+   "deneme": 3
   }
  ]
 }

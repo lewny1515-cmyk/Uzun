@@ -39,3 +39,4 @@
 2026-12-29 19:55	uzun:baslangic	Startup list in Settings	bUsfL1RuloI
 2026-12-29 19:55	uzun:kisayol	Clipboard history	bUsfL1RuloI
 2026-12-29 19:55	uzun:gizli	Reliability Monitor	bUsfL1RuloI
+2026-12-29 21:17	ram	Resource Monitor	6GAe7BlZUH4

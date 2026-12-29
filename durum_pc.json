@@ -59,25 +59,30 @@
    "id": "XtYVdF7Mj3Q",
    "kat": "ram",
    "t": 1798481250.100892
+  },
+  {
+   "id": "yQUrvVbn-Wg",
+   "kat": "disk",
+   "t": 1798545395.602643
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "XtYVdF7Mj3Q",
-   "deneme": 2
+   "id": "yQUrvVbn-Wg",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "6UagFkE3frk",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "XtYVdF7Mj3Q",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "yQUrvVbn-Wg",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

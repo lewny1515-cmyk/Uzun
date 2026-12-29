@@ -28,3 +28,4 @@
 2026-12-27 20:57	bakim	Dosya Geçmişi yedeği	6VwnZN-EwUQ
 2026-12-28 14:58	ping	Güncelleme indirmesini duraklat	6UagFkE3frk
 2026-12-28 21:07	ram	Kaynak İzleyicisi	XtYVdF7Mj3Q
+2026-12-29 14:56	disk	TRIM açık mı	yQUrvVbn-Wg

@@ -49,12 +49,17 @@
    "id": "5CaQgEcX34M",
    "kat": "cmd",
    "t": 1798493656.39622
+  },
+  {
+   "id": "wOKZA0IkZ14",
+   "kat": "baslangic",
+   "t": 1798559065.6958375
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "5CaQgEcX34M",
-   "deneme": 3
+   "id": "wOKZA0IkZ14",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -115,6 +120,11 @@
   },
   {
    "id": "5CaQgEcX34M",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "wOKZA0IkZ14",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

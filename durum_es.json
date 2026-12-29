@@ -54,9 +54,19 @@
    "id": "iYGbBwLcspg",
    "kat": "fps",
    "t": 1798561909.3604703
+  },
+  {
+   "id": "tHAFEfBq_B4",
+   "kat": "baslangic",
+   "t": 1798582617.5272636
   }
  ],
- "yorum_bekleyen": [],
+ "yorum_bekleyen": [
+  {
+   "id": "tHAFEfBq_B4",
+   "deneme": 2
+  }
+ ],
  "uzunlar": [
   "mMRe-4BtGnc",
   "kjBPvpx9PlY"
@@ -125,6 +135,11 @@
   },
   {
    "id": "iYGbBwLcspg",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "tHAFEfBq_B4",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

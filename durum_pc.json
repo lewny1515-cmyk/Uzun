@@ -83,12 +83,8 @@
  ],
  "yorum_bekleyen": [
   {
-   "id": "RY2g53Kfxbg",
-   "deneme": 3
-  },
-  {
    "id": "yONq5QA1VE8",
-   "deneme": 1
+   "deneme": 2
   }
  ],
  "listeler": {},
@@ -96,12 +92,12 @@
   {
    "id": "RY2g53Kfxbg",
    "liste": "PC Hızlandırma ve FPS Rehberleri",
-   "deneme": 4
+   "deneme": 5
   },
   {
    "id": "yONq5QA1VE8",
    "liste": "Kısa PC İpuçları",
-   "deneme": 1
+   "deneme": 2
   }
  ],
  "kapak_bekleyen": [],

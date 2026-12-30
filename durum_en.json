@@ -64,9 +64,19 @@
    "id": "toUDWlhhVtw",
    "kat": "disk",
    "t": 1798645486.4918249
+  },
+  {
+   "id": "nIMTPbj7ud8",
+   "kat": "hizmet",
+   "t": 1798666505.589062
   }
  ],
- "yorum_bekleyen": [],
+ "yorum_bekleyen": [
+  {
+   "id": "nIMTPbj7ud8",
+   "deneme": 2
+  }
+ ],
  "liste_bekleyen": [
   {
    "id": "cFGhNd0fqso",
@@ -145,6 +155,11 @@
   },
   {
    "id": "toUDWlhhVtw",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "nIMTPbj7ud8",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

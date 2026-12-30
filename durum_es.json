@@ -64,12 +64,17 @@
    "id": "w9raNM4TI7I",
    "kat": "disk",
    "t": 1798648222.6598246
+  },
+  {
+   "id": "VJwL85EgxJE",
+   "kat": "fps",
+   "t": 1798668488.2382317
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "BhEW2Ako9Rc",
-   "deneme": 3
+   "id": "VJwL85EgxJE",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -82,7 +87,7 @@
    "id": "BhEW2Ako9Rc",
    "yazi": "AJUSTES OCULTOS WINDOWS",
    "adet": 10,
-   "deneme": 3
+   "deneme": 4
   }
  ],
  "liste_bekleyen": [
@@ -164,6 +169,11 @@
   {
    "id": "BhEW2Ako9Rc",
    "liste": "Guías para acelerar tu PC y subir FPS",
+   "deneme": 0
+  },
+  {
+   "id": "VJwL85EgxJE",
+   "liste": "Trucos rápidos de PC",
    "deneme": 0
   }
  ],

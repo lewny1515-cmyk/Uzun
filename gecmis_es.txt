@@ -41,3 +41,4 @@
 2026-12-30 20:49	uzun:baslangic	Reinicia de verdad	BhEW2Ako9Rc
 2026-12-30 20:49	uzun:kisayol	Copia la ruta de un archivo	BhEW2Ako9Rc
 2026-12-30 20:49	uzun:gizli	Luz nocturna	BhEW2Ako9Rc
+2026-12-30 22:08	fps	Contador FPS de Game Bar	VJwL85EgxJE

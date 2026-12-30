@@ -59,12 +59,17 @@
    "id": "6GAe7BlZUH4",
    "kat": "ram",
    "t": 1798579065.7533355
+  },
+  {
+   "id": "toUDWlhhVtw",
+   "kat": "disk",
+   "t": 1798645486.4918249
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "6GAe7BlZUH4",
-   "deneme": 3
+   "id": "toUDWlhhVtw",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -142,6 +147,11 @@
    "id": "6GAe7BlZUH4",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "toUDWlhhVtw",
+   "liste": "Quick PC Tips",
+   "deneme": 0
   }
  ],
  "listeler": {},
@@ -155,7 +165,7 @@
    "id": "bUsfL1RuloI",
    "yazi": "HIDDEN WINDOWS SETTINGS",
    "adet": 10,
-   "deneme": 4
+   "deneme": 5
   }
  ]
 }

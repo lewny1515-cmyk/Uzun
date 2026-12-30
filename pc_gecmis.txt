@@ -41,3 +41,4 @@
 2026-12-30 17:59	uzun:baslangic	Başlangıç klasörü	RY2g53Kfxbg
 2026-12-30 17:59	uzun:kisayol	Ekran videosu çek	RY2g53Kfxbg
 2026-12-30 17:59	uzun:gizli	Güvenilirlik İzleyicisi	RY2g53Kfxbg
+2026-12-30 21:05	bakim	Windows güncellemesi	yONq5QA1VE8

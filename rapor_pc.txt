@@ -324,3 +324,37 @@
 [2026-12-30 16:40:47] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-30 16:40:47] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
 [2026-12-30 16:40:47] Bu saat için video zaten yüklendi / henüz zamanı değil
+[2026-12-30 17:44:10] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-30 17:44:11] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-30 17:44:12] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:44:12] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:45:06] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:45:06] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:46:00] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:46:29] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:46:29] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:47:42] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:47:42] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:48:35] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:48:35] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:49:10] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:49:47] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:50:07] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:50:07] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:50:38] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:50:38] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:51:32] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:52:09] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:52:09] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:52:54] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:53:24] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:53:24] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:53:59] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:54:32] Gemini gemini-2.5-flash: HTTP 404
+[2026-12-30 17:54:32] Gemini gemini-2.5-flash-lite: HTTP 404
+[2026-12-30 17:55:07] Gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)
+[2026-12-30 17:59:19] UZUN VİDEO YÜKLENDİ: https://youtu.be/RY2g53Kfxbg
+[2026-12-30 18:01:22] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-30 18:01:22] Listeye ekleme ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50&alt=json returned "Request had insufficient authentication scopes.". Details: "[
+[2026-12-30 18:01:22] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff
+[2026-12-30 18:01:22] Yorum ertelendi: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insuff

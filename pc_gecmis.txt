@@ -31,3 +31,13 @@
 2026-12-29 14:56	disk	TRIM açık mı	yQUrvVbn-Wg
 2026-12-29 21:06	cmd	Windows görüntüsünü onar	uEbx6aWXo-A
 2026-12-30 14:52	kisayol	Kapatılan sekmeyi geri aç	wOIURyjKFhU
+2026-12-30 17:59	uzun:ram	Edge uyuyan sekmeler	RY2g53Kfxbg
+2026-12-30 17:59	uzun:fps	Güç modunu yükselt	RY2g53Kfxbg
+2026-12-30 17:59	uzun:hizmet	Teslim İyileştirme paylaşımı	RY2g53Kfxbg
+2026-12-30 17:59	uzun:cmd	Enerji sorun raporu	RY2g53Kfxbg
+2026-12-30 17:59	uzun:ping	Ping'ini doğru ölç	RY2g53Kfxbg
+2026-12-30 17:59	uzun:disk	Boş alanı listele	RY2g53Kfxbg
+2026-12-30 17:59	uzun:gpu	Ekran sürücüsünü yenile	RY2g53Kfxbg
+2026-12-30 17:59	uzun:baslangic	Başlangıç klasörü	RY2g53Kfxbg
+2026-12-30 17:59	uzun:kisayol	Ekran videosu çek	RY2g53Kfxbg
+2026-12-30 17:59	uzun:gizli	Güvenilirlik İzleyicisi	RY2g53Kfxbg

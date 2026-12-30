@@ -79,25 +79,30 @@
  "yorum_bekleyen": [
   {
    "id": "wOIURyjKFhU",
-   "deneme": 2
+   "deneme": 3
+  },
+  {
+   "id": "RY2g53Kfxbg",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "uEbx6aWXo-A",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "wOIURyjKFhU",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "RY2g53Kfxbg",
+   "liste": "PC Hızlandırma ve FPS Rehberleri",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],
  "uzunlar": [
   "nzLNbyw85mo",
-  "di-9-kF3kng"
+  "di-9-kF3kng",
+  "RY2g53Kfxbg"
  ]
 }

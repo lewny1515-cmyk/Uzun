@@ -59,12 +59,17 @@
    "id": "tHAFEfBq_B4",
    "kat": "baslangic",
    "t": 1798582617.5272636
+  },
+  {
+   "id": "w9raNM4TI7I",
+   "kat": "disk",
+   "t": 1798648222.6598246
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "tHAFEfBq_B4",
-   "deneme": 3
+   "id": "w9raNM4TI7I",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -140,6 +145,11 @@
   },
   {
    "id": "tHAFEfBq_B4",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "w9raNM4TI7I",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

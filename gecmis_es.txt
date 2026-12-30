@@ -31,3 +31,13 @@
 2026-12-29 16:31	fps	Info de DirectX	iYGbBwLcspg
 2026-12-29 22:16	baslangic	Qué arranca con tu PC	tHAFEfBq_B4
 2026-12-30 16:30	disk	TRIM para tu SSD	w9raNM4TI7I
+2026-12-30 20:49	uzun:ram	Mira la velocidad de tu RAM	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:fps	Sube el modo de energía	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:hizmet	Frena apps en segundo plano	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:cmd	Informe de energía	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:ping	Dónde empieza el retraso	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:disk	Borra archivos temporales	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:gpu	Energía en NVIDIA	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:baslangic	Reinicia de verdad	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:kisayol	Copia la ruta de un archivo	BhEW2Ako9Rc
+2026-12-30 20:49	uzun:gizli	Luz nocturna	BhEW2Ako9Rc

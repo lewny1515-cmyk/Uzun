@@ -68,15 +68,23 @@
  ],
  "yorum_bekleyen": [
   {
-   "id": "w9raNM4TI7I",
+   "id": "BhEW2Ako9Rc",
    "deneme": 2
   }
  ],
  "uzunlar": [
   "mMRe-4BtGnc",
-  "kjBPvpx9PlY"
+  "kjBPvpx9PlY",
+  "BhEW2Ako9Rc"
  ],
- "kapak_bekleyen": [],
+ "kapak_bekleyen": [
+  {
+   "id": "BhEW2Ako9Rc",
+   "yazi": "AJUSTES OCULTOS WINDOWS",
+   "adet": 10,
+   "deneme": 2
+  }
+ ],
  "liste_bekleyen": [
   {
    "id": "mMRe-4BtGnc",
@@ -151,6 +159,11 @@
   {
    "id": "w9raNM4TI7I",
    "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "BhEW2Ako9Rc",
+   "liste": "Guías para acelerar tu PC y subir FPS",
    "deneme": 0
   }
  ],

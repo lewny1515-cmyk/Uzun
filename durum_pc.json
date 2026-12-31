@@ -79,25 +79,30 @@
    "id": "yONq5QA1VE8",
    "kat": "bakim",
    "t": 1798653958.3333197
+  },
+  {
+   "id": "8cQUISrfQ50",
+   "kat": "fps",
+   "t": 1798718072.9642332
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "yONq5QA1VE8",
-   "deneme": 2
+   "id": "8cQUISrfQ50",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "RY2g53Kfxbg",
-   "liste": "PC Hızlandırma ve FPS Rehberleri",
-   "deneme": 5
-  },
-  {
    "id": "yONq5QA1VE8",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "8cQUISrfQ50",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

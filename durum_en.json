@@ -74,12 +74,17 @@
    "id": "i1Sk9RmrW2c",
    "kat": "cmd",
    "t": 1798731810.0401602
+  },
+  {
+   "id": "p0MYhogg2EA",
+   "kat": "gpu",
+   "t": 1798752728.2768097
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "i1Sk9RmrW2c",
-   "deneme": 3
+   "id": "p0MYhogg2EA",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -170,6 +175,11 @@
   },
   {
    "id": "i1Sk9RmrW2c",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "p0MYhogg2EA",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

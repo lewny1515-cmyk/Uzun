@@ -69,12 +69,17 @@
    "id": "nIMTPbj7ud8",
    "kat": "hizmet",
    "t": 1798666505.589062
+  },
+  {
+   "id": "i1Sk9RmrW2c",
+   "kat": "cmd",
+   "t": 1798731810.0401602
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "nIMTPbj7ud8",
-   "deneme": 3
+   "id": "i1Sk9RmrW2c",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -160,6 +165,11 @@
   },
   {
    "id": "nIMTPbj7ud8",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "i1Sk9RmrW2c",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

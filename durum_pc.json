@@ -84,25 +84,30 @@
    "id": "8cQUISrfQ50",
    "kat": "fps",
    "t": 1798718072.9642332
+  },
+  {
+   "id": "ShM5ZTsjlsc",
+   "kat": "hizmet",
+   "t": 1798740316.9858117
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "8cQUISrfQ50",
-   "deneme": 2
+   "id": "ShM5ZTsjlsc",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "yONq5QA1VE8",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "8cQUISrfQ50",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "ShM5ZTsjlsc",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

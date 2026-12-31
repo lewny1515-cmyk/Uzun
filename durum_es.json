@@ -69,12 +69,17 @@
    "id": "VJwL85EgxJE",
    "kat": "fps",
    "t": 1798668488.2382317
+  },
+  {
+   "id": "IjZl9YuGT7s",
+   "kat": "cmd",
+   "t": 1798734703.1110003
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "VJwL85EgxJE",
-   "deneme": 3
+   "id": "IjZl9YuGT7s",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -82,14 +87,7 @@
   "kjBPvpx9PlY",
   "BhEW2Ako9Rc"
  ],
- "kapak_bekleyen": [
-  {
-   "id": "BhEW2Ako9Rc",
-   "yazi": "AJUSTES OCULTOS WINDOWS",
-   "adet": 10,
-   "deneme": 5
-  }
- ],
+ "kapak_bekleyen": [],
  "liste_bekleyen": [
   {
    "id": "mMRe-4BtGnc",
@@ -173,6 +171,11 @@
   },
   {
    "id": "VJwL85EgxJE",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "IjZl9YuGT7s",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

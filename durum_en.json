@@ -88,8 +88,8 @@
  ],
  "yorum_bekleyen": [
   {
-   "id": "1pqnoi-8Au0",
-   "deneme": 3
+   "id": "jAUM51larnU",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -192,13 +192,26 @@
    "id": "1pqnoi-8Au0",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "jAUM51larnU",
+   "liste": "PC Speed and FPS Guides",
+   "deneme": 0
   }
  ],
  "listeler": {},
  "uzunlar": [
   "QpLoM5YolN8",
   "7Z2ZJmiwZCU",
-  "bUsfL1RuloI"
+  "bUsfL1RuloI",
+  "jAUM51larnU"
  ],
- "kapak_bekleyen": []
+ "kapak_bekleyen": [
+  {
+   "id": "jAUM51larnU",
+   "yazi": "HIDDEN WINDOWS SETTINGS",
+   "adet": 10,
+   "deneme": 2
+  }
+ ]
 }

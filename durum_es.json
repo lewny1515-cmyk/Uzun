@@ -79,12 +79,17 @@
    "id": "fH6I45Sj20E",
    "kat": "bakim",
    "t": 1798755715.2979
+  },
+  {
+   "id": "Huvp5uDdC-U",
+   "kat": "disk",
+   "t": 1798821525.2837155
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "fH6I45Sj20E",
-   "deneme": 3
+   "id": "Huvp5uDdC-U",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -186,6 +191,11 @@
   },
   {
    "id": "fH6I45Sj20E",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "Huvp5uDdC-U",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

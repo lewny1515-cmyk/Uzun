@@ -84,9 +84,19 @@
    "id": "Huvp5uDdC-U",
    "kat": "disk",
    "t": 1798821525.2837155
+  },
+  {
+   "id": "o1nhmy1K59g",
+   "kat": "ping",
+   "t": 1798841992.230701
   }
  ],
- "yorum_bekleyen": [],
+ "yorum_bekleyen": [
+  {
+   "id": "o1nhmy1K59g",
+   "deneme": 2
+  }
+ ],
  "uzunlar": [
   "mMRe-4BtGnc",
   "kjBPvpx9PlY",
@@ -191,6 +201,11 @@
   },
   {
    "id": "Huvp5uDdC-U",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "o1nhmy1K59g",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

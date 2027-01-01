@@ -79,12 +79,17 @@
    "id": "p0MYhogg2EA",
    "kat": "gpu",
    "t": 1798752728.2768097
+  },
+  {
+   "id": "1pqnoi-8Au0",
+   "kat": "ping",
+   "t": 1798818212.7617347
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "p0MYhogg2EA",
-   "deneme": 3
+   "id": "1pqnoi-8Au0",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -180,6 +185,11 @@
   },
   {
    "id": "p0MYhogg2EA",
+   "liste": "Quick PC Tips",
+   "deneme": 0
+  },
+  {
+   "id": "1pqnoi-8Au0",
    "liste": "Quick PC Tips",
    "deneme": 0
   }

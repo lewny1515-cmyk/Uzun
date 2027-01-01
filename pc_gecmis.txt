@@ -44,3 +44,4 @@
 2026-12-30 21:05	bakim	Windows güncellemesi	yONq5QA1VE8
 2026-12-31 14:54	fps	Arka plan kaydını kapat	8cQUISrfQ50
 2026-12-31 21:05	hizmet	Gereksiz bildirimleri kapat	ShM5ZTsjlsc
+2027-01-01 14:52	cmd	Sistem bilgisi tek komutta	W8K5F-x_T1M

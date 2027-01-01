@@ -89,25 +89,30 @@
    "id": "ShM5ZTsjlsc",
    "kat": "hizmet",
    "t": 1798740316.9858117
+  },
+  {
+   "id": "W8K5F-x_T1M",
+   "kat": "cmd",
+   "t": 1798804355.0836608
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "ShM5ZTsjlsc",
-   "deneme": 2
+   "id": "W8K5F-x_T1M",
+   "deneme": 1
   }
  ],
  "listeler": {},
  "liste_bekleyen": [
   {
-   "id": "8cQUISrfQ50",
-   "liste": "Kısa PC İpuçları",
-   "deneme": 5
-  },
-  {
    "id": "ShM5ZTsjlsc",
    "liste": "Kısa PC İpuçları",
-   "deneme": 2
+   "deneme": 4
+  },
+  {
+   "id": "W8K5F-x_T1M",
+   "liste": "Kısa PC İpuçları",
+   "deneme": 1
   }
  ],
  "kapak_bekleyen": [],

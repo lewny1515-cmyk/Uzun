@@ -89,12 +89,17 @@
    "id": "o1nhmy1K59g",
    "kat": "ping",
    "t": 1798841992.230701
+  },
+  {
+   "id": "PO3lqyCGq5Y",
+   "kat": "gpu",
+   "t": 1798906670.347891
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "o1nhmy1K59g",
-   "deneme": 3
+   "id": "PO3lqyCGq5Y",
+   "deneme": 2
   }
  ],
  "uzunlar": [
@@ -206,6 +211,11 @@
   },
   {
    "id": "o1nhmy1K59g",
+   "liste": "Trucos rápidos de PC",
+   "deneme": 0
+  },
+  {
+   "id": "PO3lqyCGq5Y",
    "liste": "Trucos rápidos de PC",
    "deneme": 0
   }

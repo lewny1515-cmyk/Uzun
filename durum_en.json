@@ -99,7 +99,7 @@
  "yorum_bekleyen": [
   {
    "id": "ceu6fW3vzRU",
-   "deneme": 2
+   "deneme": 3
   }
  ],
  "liste_bekleyen": [
@@ -226,12 +226,5 @@
   "bUsfL1RuloI",
   "jAUM51larnU"
  ],
- "kapak_bekleyen": [
-  {
-   "id": "jAUM51larnU",
-   "yazi": "HIDDEN WINDOWS SETTINGS",
-   "adet": 10,
-   "deneme": 5
-  }
- ]
+ "kapak_bekleyen": []
 }

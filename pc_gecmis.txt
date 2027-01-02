@@ -46,3 +46,4 @@
 2026-12-31 21:05	hizmet	Gereksiz bildirimleri kapat	ShM5ZTsjlsc
 2027-01-01 14:52	cmd	Sistem bilgisi tek komutta	W8K5F-x_T1M
 2027-01-01 20:57	disk	Disk sağlığını gör	vxB7F_h0f9Q
+2027-01-02 14:44	ram	RAM hızını öğren	XXfOHAmZSds

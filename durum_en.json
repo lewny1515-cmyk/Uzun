@@ -89,12 +89,17 @@
    "id": "opyXocqSbvY",
    "kat": "ping",
    "t": 1798837827.179245
+  },
+  {
+   "id": "ceu6fW3vzRU",
+   "kat": "disk",
+   "t": 1798903737.6139016
   }
  ],
  "yorum_bekleyen": [
   {
-   "id": "opyXocqSbvY",
-   "deneme": 3
+   "id": "ceu6fW3vzRU",
+   "deneme": 2
   }
  ],
  "liste_bekleyen": [
@@ -207,6 +212,11 @@
    "id": "opyXocqSbvY",
    "liste": "Quick PC Tips",
    "deneme": 0
+  },
+  {
+   "id": "ceu6fW3vzRU",
+   "liste": "Quick PC Tips",
+   "deneme": 0
   }
  ],
  "listeler": {},
@@ -221,7 +231,7 @@
    "id": "jAUM51larnU",
    "yazi": "HIDDEN WINDOWS SETTINGS",
    "adet": 10,
-   "deneme": 4
+   "deneme": 5
   }
  ]
 }
